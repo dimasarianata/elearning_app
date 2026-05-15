@@ -167,7 +167,6 @@ class _ProfilePageState extends State<ProfilePage> {
 
                     SizedBox(height: 30),
 
-                    // 🔥 BUTTON EDIT
                     SizedBox(
                       width: double.infinity,
                       child: ElevatedButton(
@@ -186,7 +185,6 @@ class _ProfilePageState extends State<ProfilePage> {
 
                     SizedBox(height: 10),
 
-                    // 🔥 BUTTON LOGOUT
                     SizedBox(
                       width: double.infinity,
                       child: OutlinedButton(
